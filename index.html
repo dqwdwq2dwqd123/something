@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Poop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="card" role="main" aria-labelledby="title">
+      <div class="heart" aria-hidden="true">
+        <svg
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          width="180"
+          height="180"
+          style="color: var(--accent)"
+        >
+          <path
+            d="M12 21s-7.5-4.86-10-8.26C-0.5 7.29 3.5 3 7.5 5.25 9.1 6.35 10 8 12 9.5c2-1.5 2.9-3.15 4.5-4.25C20.5 3 24.5 7.29 22 12.74 19.5 16.14 12 21 12 21z"
+          />
+        </svg>
+      </div>
+
+      <header>
+        <div class="logo">❤</div>
+        <div>
+          <h1 id="title">A little page for my darling</h1>
+          <p class="lead">
+            I'm so so sorry darling, press the button when you're ready.
+          </p>
+        </div>
+      </header>
+
+      <section class="sorry-box" aria-label="apology">
+        <div>
+          <div class="sorry-text"></div>
+          <div class="tiny">BELLO MM_237.</div>
+        </div>
+        <div>
+          <button id="openBtn" class="btn" aria-controls="loveLetter">
+            Press me
+          </button>
+        </div>
+      </section>
+
+      <article id="loveLetter" class="letter" aria-live="polite">
+        <div class="letter-inner">
+          <div id="typed" class="typing"></div>
+        </div>
+      </article>
+
+      <footer>Made with love ❤️</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
